@@ -1,5 +1,5 @@
 ## Requirements
-- **PHP**:: head over to [Magento 2.1.x](https://devdocs.magento.com/guides/v2.1/install-gde/system-requirements-tech.html#php) and [Magento 2.2.x](https://devdocs.magento.com/guides/v2.2/install-gde/system-requirements-tech.html#php) technology stack for supported version.
+- **PHP** head over to [Magento 2.1.x](https://devdocs.magento.com/guides/v2.1/install-gde/system-requirements-tech.html#php) and [Magento 2.2.x](https://devdocs.magento.com/guides/v2.2/install-gde/system-requirements-tech.html#php) technology stack for supported version.
 
 ## Prerequisites
 * Backup your Magento store file system and database before installation.
@@ -13,4 +13,4 @@
 * 2.2.x
 
 ### Magento EE:
-Coming soon
+Contact us at [support@botgento.com](mailto:support@botgento.com)
