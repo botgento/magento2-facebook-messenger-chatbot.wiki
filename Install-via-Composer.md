@@ -10,9 +10,9 @@ Before you continue, you must go through the following things:
 * Open any SSH client utility for e.g. [Putty](https://www.putty.org/).
 * Connect your Magento store with relevant user and privileges.
 * Switch your current directory to Magento root.
-* Enter following command in root directory:
+* Enter following command in the root directory:
 ```
-composer require botgento/magento2
+composer require botgento/facebook-messenger-chatbot
 ```
 
 ***
