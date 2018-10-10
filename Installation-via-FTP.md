@@ -1,4 +1,4 @@
-Download the latest extension archive from the [release tab](https://github.com/botgento/magento1-facebook-messenger-chatbot/releases) and follow below steps. Its recommend to checking [Prerequisites](https://github.com/botgento/magento1-facebook-messenger-chatbot/wiki/Compatibility#prerequisites) before installing.
+Download the latest extension archive which entitled with _**Botgento_Base_x.x.x.zip**_ from the [release tab](https://github.com/botgento/magento1-facebook-messenger-chatbot/releases) and follow below steps. Its recommend to checking [Prerequisites](https://github.com/botgento/magento1-facebook-messenger-chatbot/wiki/Compatibility#prerequisites) before installing.
 
 **1. Extract downloaded package**
 * Extract the downloaded extension archive into your local system.
