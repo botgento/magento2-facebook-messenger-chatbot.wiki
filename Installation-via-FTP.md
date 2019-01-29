@@ -13,7 +13,7 @@ Download the latest extension archive which entitled with _**Botgento_Base_x.x.x
 **3. Activate plugin**
 * Execute following commands in Magento root directory:
 ```
-php bin/magento setup:di:complie
+php bin/magento setup:di:compile
 php bin/magento module:enable Botgento_Base
 php bin/magento setup:upgrade
 php bin/magento cache:clean
