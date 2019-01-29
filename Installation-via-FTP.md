@@ -7,7 +7,7 @@ Download the latest extension archive which entitled with _**Botgento_Base_x.x.x
 **2. Connect FTP and upload extension files.**
 * Connect your Magento store FTP using any FTP client application. 
 * After connecting, switch your current directory to Magento root folder.
-* Now upload the local extracted files/folders to Magento root directory.
+* Create new folders **Botgento/Base** inside your **MAGENTO_ROOT/app/code** directory and upload the local extracted files/folders to into that directory.
 
 ***
 **3. Activate plugin**
